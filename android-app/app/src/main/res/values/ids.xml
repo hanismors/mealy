@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="changePasswordOption" type="id" />
+    <item name="dietaryPreferencesOption" type="id" />
+    <item name="allergyOption" type="id" />
+    <item name="savedRecipeOption" type="id" />
+</resources>

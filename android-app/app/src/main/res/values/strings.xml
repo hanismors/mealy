@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Mealy</string>
+    <string name="button">Button</string>
+    <string name="date">Monday, 31 August</string>
+    <string name="intro">Hello Vicky</string>
+    <string name="intro2">Today\'s Meal Plan</string>
+
+    <string name="todo">TODO</string>
+    <string name="meal_plan">Meal Plan</string>
+    <string name="recipes">Recipes</string>
+    <string name="profile">Profile</string>
+    <string name="see_all">See All</string>
+    <string name="hello_vicky">Hello Vicky</string>
+    <string name="title_activity_login">LoginActivity</string>
+    <string name="prompt_email">Email</string>
+    <string name="prompt_password">Password</string>
+    <string name="action_sign_in">Sign in or register</string>
+    <string name="action_sign_in_short">Sign in</string>
+    <string name="welcome">"Welcome !"</string>
+    <string name="invalid_username">Not a valid username</string>
+    <string name="invalid_password">Password must be >5 characters</string>
+    <string name="login_failed">"Login failed"</string>
+    <string name="login">Login</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="register">Register</string>
+    <string name="menu_button">menu_button</string>
+    <string name="click_to_login">Click to Login</string>
+    <string name="allergy_dislike_food">Allergy / Dislike Food</string>
+    <string name="profile_image">Profile Image</string>
+    <string name="dietary_preference">Dietary Preference</string>
+</resources>

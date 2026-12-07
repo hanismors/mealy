@@ -1,0 +1,35 @@
+# Secrets & local Firebase configs
+*firebase-adminsdk*.json
+google-services.json
+local.properties
+.env
+*.pem
+
+# Android / Gradle / IDE
+*.iml
+.gradle/
+.idea/
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Large ML datasets & trained model binaries
+*.csv
+*.h5
+*.tflite
+*.pkl
+*.save
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db

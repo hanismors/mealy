@@ -1,0 +1,27 @@
+# Secrets - NEVER commit Firebase Admin SDK private keys
+*firebase-adminsdk*.json
+*.pem
+.env
+
+# Large datasets (>100MB fails GitHub's file size limit)
+*.csv
+
+# Trained model binaries & serialized artifacts (host on Google Drive / Hugging Face / GitHub Releases)
+*.h5
+*.tflite
+*.pkl
+*.save
+
+# Python / Jupyter artifacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+*.log
+
+# Unused/temporary files
+2.12.0
+2.20.0
+user_id_map.json
+mealy-repo/

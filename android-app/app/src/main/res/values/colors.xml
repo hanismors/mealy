@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="lightbrown">#FFF8EE</color>
+    <color name="brown">#7F6749</color>
+    <color name="graybrown">#A78D6D</color>
+    <color name="darkbrown">#513000</color>
+    <color name="darkorange">#8E6330</color>
+
+</resources>
